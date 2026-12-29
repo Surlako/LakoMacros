@@ -1,0 +1,12 @@
+## Interface: 16001, 16002
+## Title: LakoMacros
+## Notes: Health, bandage, water and plain food macros. Type /lkm on each character to start.
+## Version: 1.0.0
+## Author: Lako
+## IconTexture: 134829
+## SavedVariablesPerCharacter: LakoMacrosDB
+
+Items.lua
+Selection.lua
+Storage.lua
+LakoMacros.lua
